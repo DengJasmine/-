@@ -1,0 +1,5 @@
+{
+  "name": "每周外卖计划",
+  "description": "一个 AI 驱动的膳食计划程序，根据您最喜欢的餐厅生成周一至周五的外卖时间表。",
+  "requestFramePermissions": []
+}
